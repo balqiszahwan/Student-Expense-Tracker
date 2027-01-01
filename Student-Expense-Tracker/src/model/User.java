@@ -1,3 +1,4 @@
+
 package model;
 
 public class User {
@@ -7,9 +8,9 @@ public class User {
     private String email;
 
     public User(int userId, String name, String email) {
-        setUserId(userId);
-        setName(name);
-        setEmail(email);
+        this.userId = userId;
+        this.name = name;
+        this.email = email;
     }
 
     public User(String name, String email) {

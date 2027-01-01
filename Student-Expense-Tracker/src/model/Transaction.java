@@ -8,9 +8,9 @@ public abstract class Transaction {
     private Category category;
 
     public Transaction(String description, double amount, String date) {
-        setDescription(description);
-        setAmount(amount);
-        setDate(date);
+        this.description = description;
+        this.amount = amount;
+        this.date = date;
     }
 
     public Transaction(String description, double amount,

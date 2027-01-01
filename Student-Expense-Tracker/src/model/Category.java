@@ -1,6 +1,6 @@
 package model;
 
-public class Category {
+public final class Category {
 
     private int categoryId;
     private String categoryName;

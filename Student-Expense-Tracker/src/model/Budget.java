@@ -1,6 +1,6 @@
 package model;
 
-public class Budget {
+public final class Budget {
 
     private int budgetId;
     private String budgetName;
